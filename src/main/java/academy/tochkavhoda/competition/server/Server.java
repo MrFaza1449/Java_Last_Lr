@@ -18,7 +18,7 @@ public class Server {
     private final ApplicationService applicationService = new academy.tochkavhoda.competition.service.impl.ApplicationServiceImpl();
     private final ResultService resultService = new academy.tochkavhoda.competition.service.impl.ResultServiceImpl();
 
-    // Registration
+    // Рега
     public academy.tochkavhoda.competition.server.ServerResponse registerParticipant(String requestJsonString) {
         return participantService.registerParticipant(requestJsonString);
     }
